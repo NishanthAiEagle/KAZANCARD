@@ -522,7 +522,7 @@
 
     <a-assets timeout="30000">
       <!-- Preload first dish immediately so it's ready on first marker hit -->
-      <a-asset-item id="preload0" src="3d-model/Agedashi-Tofu/Agedashi-Tofu.glb"></a-asset-item>
+      <a-asset-item id="preload0" src="3d-model/KaramisoRamen/KaramisoRamen.glb"></a-asset-item>
     </a-assets>
 
     <a-light type="ambient"     color="#fff8ee" intensity="0.65"></a-light>
@@ -547,20 +547,20 @@
        DISH DATA
     ══════════════════════════════════════ */
     const dishes = [
-      { name: "KaramisoRamen",    folder: 'KaramisoRamen',    model: "KaramisoRamen.glb",    scale: "4 4 4",    rotation: "90 90 90" },
-      { name: "shioramen",        folder: 'ShioRamen',        model: "ShioRamen.glb",        scale: "4 4 4",    rotation: "90 90 90" },
-      { name: "shoyuramen",       folder: 'ShoyuRamen',       model: "ShoyuRamen.glb",       scale: "4 4 4",    rotation: "90 90 90" },
-      { name: "tantanmen",        folder: 'Tantanman',        model: "Tantanman.glb",        scale: "4 4 4",    rotation: "90 90 90" },
-      { name: "Agedashi Tofu",    folder: "Agedashi-Tofu",    model: "Agedashi-Tofu.glb",    scale: ".8 .8 .8", rotation: "90 90 90" },
-      { name: "Edamame",          folder: "Edamame",          model: "Edamame.glb",          scale: "4 4 4",    rotation: "90 90 90" },
-      { name: "Gyoza",            folder: "Gyoza",            model: "Gyoza.glb",            scale: "8 8 8",    rotation: "90 90 90" },
-      { name: "Karaage",          folder: "Karaage",          model: "Karaage.glb",          scale: "4 4 4",    rotation: "90 90 90" },
-      { name: "Matcha Ice Cream", folder: "Matcha-Ice-Cream", model: "Matcha-Ice-Cream.glb", scale: "4 4 4",    rotation: "90 90 90" },
-      { name: "Miso Soup",        folder: "Miso-Soup",        model: "Miso-Soup.glb",        scale: "4 4 4",    rotation: "90 90 90" },
-      { name: "Ramen",            folder: "Ramen",            model: "Ramen.glb",            scale: "4 4 4",    rotation: "90 90 90" },
-      { name: "Salmon Sashimi",   folder: "Salmon-Sashimi",   model: "Salmon-Sashimi.glb",   scale: "4 4 4",    rotation: "90 90 90" },
-      { name: "Takoyaki",         folder: "Takoyaki",         model: "Takoyaki.glb",         scale: "4 4 4",    rotation: "90 90 90" },
-      { name: "Tempura",          folder: "Tempura",          model: "Tempura.glb",          scale: "4 4 4",    rotation: "90 90 90" },
+{ name: "Karamiso Ramen",  folder: "KaramisoRamen",    model: "KaramisoRamen.glb",    thumb: "karamisoramen.png",    scale: "4 4 4", rotation: "90 90 90" },
+{ name: "Shio Ramen",      folder: "ShioRamen",        model: "ShioRamen.glb",        thumb: "shioramen.png",        scale: "4 4 4", rotation: "90 90 90" },
+{ name: "Shoyu Ramen",     folder: "ShoyuRamen",       model: "ShoyuRamen.glb",       thumb: "shoyuramen.png",       scale: "4 4 4", rotation: "90 90 90" },
+{ name: "Tantanmen",       folder: "Tantanman",        model: "Tantanman.glb",        thumb: "Tantanmen.png",        scale: "4 4 4", rotation: "90 90 90" },  
+{ name: "Agedashi Tofu",   folder: "Agedashi-Tofu",    model: "Agedashi-Tofu.glb",    thumb: "Agedashi-Tofu.png",    scale: "4 4 4", rotation: "90 90 90" },
+{ name: "Edamame",         folder: "Edamame",          model: "Edamame.glb",          thumb: "Edamame.png",          scale: "4 4 4", rotation: "90 90 90" },
+{ name: "Gyoza",           folder: "Gyoza",            model: "Gyoza.glb",            thumb: "Gyoza.png",            scale: "4 4 4", rotation: "90 90 90" },
+{ name: "Karaage",         folder: "Karaage",          model: "Karaage.glb",          thumb: "Karaage.png",          scale: "4 4 4", rotation: "90 90 90" },
+{ name: "Matcha Ice Cream",folder: "Matcha-Ice-Cream", model: "Matcha-Ice-Cream.glb", thumb: "Matcha-Ice-Cream.png", scale: "4 4 4", rotation: "90 90 90" },
+{ name: "Miso Soup",       folder: "Miso-Soup",        model: "Miso-Soup.glb",        thumb: "Miso-Soup.png",        scale: "4 4 4", rotation: "90 90 90" },
+{ name: "Ramen",           folder: "Ramen",            model: "Ramen.glb",            thumb: "Ramen.png",            scale: "4 4 4", rotation: "90 90 90" },
+{ name: "Salmon Sashimi",  folder: "Salmon-Sashimi",   model: "Salmon-Sashimi.glb",   thumb: "Salmon-Sashimi.png",   scale: "4 4 4", rotation: "90 90 90" },
+{ name: "Takoyaki",        folder: "Takoyaki",         model: "Takoyaki.glb",         thumb: "Takoyaki.png",         scale: "4 4 4", rotation: "90 90 90" },
+{ name: "Tempura",         folder: "Tempura",          model: "Tempura.glb",          thumb: "Tempura.png",          scale: "4 4 4", rotation: "90 90 90" },
     ];
 
     let currentIndex = -1;
@@ -590,7 +590,7 @@
       thumb.className = 'dish-thumb' + (i === 0 ? ' active' : '');
       thumb.innerHTML = `
         <div class="thumb-img-wrap">
-          <img src="3d-model/${dish.folder}/${dish.folder}.png"
+          <img src="3d-model/${dish.folder}/${dish.thumb}"
                onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%2250%22 height=%2250%22%3E%3Crect width=%2250%22 height=%2250%22 rx=%2225%22 fill=%22%231a1510%22/%3E%3C/svg%3E'"
                alt="${dish.name}" draggable="false">
           <div class="thumb-active-ring"></div>
